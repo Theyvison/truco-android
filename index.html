@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Truco</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div id="menu">
+      <h1>♠ Truco ♥</h1>
+      <p>Truco paulista, 1 contra 1, até 12 pontos</p>
+      <input id="n0" placeholder="Seu nome" maxlength="12">
+      <input id="n1" placeholder="Nome do jogador 2 (só no modo 2 jogadores)" maxlength="12">
+      <label class="menu-setting" for="difficulty">Dificuldade da máquina</label>
+      <select id="difficulty">
+        <option value="normal">Normal</option>
+        <option value="easy">Fácil</option>
+        <option value="hard">Difícil</option>
+      </select>
+      <button class="btn" data-action="start-cpu">Jogar contra a máquina</button>
+      <button class="btn" data-action="start-pvp">Dois jogadores, no mesmo aparelho</button>
+      <button class="btn mini" data-action="rules">Ver as regras</button>
+      <button class="btn mini" data-action="stats">Estatísticas</button>
+      <button
+        class="btn mini"
+        id="menu-music"
+        data-action="toggle-music"
+        aria-label="Tocar música de fundo"
+        aria-pressed="false"
+      >🎵 Tocar música</button>
+    </div>
+    <div id="game">
+      <div id="hdr"></div>
+      <div id="turn-indicator" aria-live="polite"></div>
+      <div id="table">
+        <div class="hand" id="top"></div>
+        <div class="mid" id="mid"></div>
+        <div class="hand mine" id="bot"></div>
+        <div id="toast"></div>
+        <button class="btn mini table-control quit-control" data-action="quit">Sair</button>
+        <button
+          class="btn mini table-control music-control"
+          id="mus"
+          data-action="toggle-music"
+          aria-label="Tocar música de fundo"
+          aria-pressed="false"
+        >🔇</button>
+        <button
+          class="btn mini table-control sound-control"
+          id="snd"
+          data-action="toggle-sound"
+          aria-label="Ligar ou desligar o som"
+        >🔊</button>
+      </div>
+      <div id="msg"></div>
+      <div id="act"></div>
+    </div>
+    <div class="modal" id="modal"></div>
+    <div class="modal modal-quit" id="quit"></div>
+  </body>
+</html>

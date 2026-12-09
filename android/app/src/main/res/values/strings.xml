@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Truco</string>
+    <string name="title_activity_main">Truco</string>
+    <string name="package_name">com.theyvison.truco</string>
+    <string name="custom_url_scheme">com.theyvison.truco</string>
+</resources>
